@@ -67,6 +67,3 @@ The Resume Builder App leverages standard and custom objects.
         * Skills List (Skills_List__c) - List of skills.
         * Sort Order (Sort_Order__c) - Order in which the user wants the Technical Skills sorted.
     * Default Record Type and Page layout used.
-# Design Notes and Limitations
-* Sites cannot be packaged. Instead a document that is part of the Application outlines the setup. Also included in this Wiki.
-* Resume looks up to Contact rather than a Master-Detail relationship because of issues encountered with SFDX and M-D relationships. There were also some issues using Sites and it was just easier to keep this relationship. 
